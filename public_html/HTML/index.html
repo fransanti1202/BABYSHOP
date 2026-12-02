@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de productos para bebés en Arequipa: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes con envío a domicilio.">
+    <meta name="keywords" content="tienda de bebés, coches para bebé, sillas de auto, lactancia, pañales, juguetes, Arequipa">
+    <meta name="author" content="BabyShop">
+    <title>BabyShop | Todo para tu bebé en Arequipa</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/index.css">
+</head>
+
+<body>
+
+<table border="0" width="100%" cellpadding="0" cellspacing="0" class="tabla-anuncios">
+    <tr>
+        <td>
+            <marquee>
+                <span class="barra-anuncios">
+                    Regístrate como cliente y obtén 30% de descuento en tu primera compra
+                </span>
+
+                <span class="barra-anuncios">
+                    Envíos gratis por compras superiores a S/250.00. Válido solo para Arequipa-Hunter
+                </span>
+
+                <span class="barra-anuncios">
+                    Precios más bajos por tu cupón AREQUIPEÑO hasta el 10 de Diciembre
+                </span>
+
+                <span class="barra-anuncios">
+                    S/30 OFF por el cupón POWERPAY30
+                </span>
+            </marquee>
+        </td>
+
+        <td align="right" class="botones-arriba">
+            <a href="login.html" class="btn-encabezado" title="Iniciar Sesión">👤</a>
+            <a href="carrito.html" class="btn-encabezado" title="Carrito de Compras">🛒</a>
+        </td>
+    </tr>
+</table>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<h1 class="titulo-principal">
+    Todo para tu niño al alcance de tus manos
+</h1>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<!-- Main -->
+<main id="main">
+
+    <!-- CARRUSEL -->
+    <div id="carousel" class="carousel slide carousel-fade">
+
+        <input type="radio" name="carrusel" id="auto" checked>
+        <input type="radio" name="carrusel" id="slide1">
+        <input type="radio" name="carrusel" id="slide2">
+        <input type="radio" name="carrusel" id="slide3">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item item1">
+                <img class="d-block w-100" src="../IMG/CARRUSEL/Carrusel.webp" alt="BabyShop 1">
+
+                <div class="overlay">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-texto">
+                                <h1>Bienvenido a BabyShop</h1>
+                                <p class="d-none d-md-block">
+                                    Todo lo que tu bebé necesita en un solo lugar: coches,
+                                    sillas de auto, lactancia, dormitorio y juguetería.
+                                    ¡Regístrate y obtén 30% de descuento en tu primera compra!
+                                </p>
+                                <a href="productos.html" class="btn-outline-light">Ver productos</a>
+                                <a href="registro.html" class="btn-babyshop">Registrarme</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item item2">
+                <img class="d-block w-100" src="../IMG/CARRUSEL/Carrusel1.webp" alt="BabyShop 2">
+
+                <div class="overlay">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-texto">
+                                <h1>Hasta 40% de descuento</h1>
+                                <p class="d-none d-md-block">
+                                    Coche Paseo Zuri 360° de INFANTI ahora a solo S/ 659.40.
+                                    Aprovecha también el cupón POWERPAY30 y llévate S/30 OFF.
+                                </p>
+                                <a href="productos.html" class="btn-outline-light">Ver ofertas</a>
+                                <a href="carrito.html" class="btn-babyshop">Agregar al carrito</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item item3">
+                <img class="d-block w-100" src="../IMG/CARRUSEL/Carrusel2.webp" alt="BabyShop 3">
+
+                <div class="overlay">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-texto">
+                                <h1>Envío gratis en Arequipa</h1>
+                                <p class="d-none d-md-block">
+                                    Por compras superiores a S/250.00 te lo llevamos gratis
+                                    hasta tu casa en Hunter - Arequipa.
+                                </p>
+                                <a href="contacto.html" class="btn-outline-light">Contáctanos</a>
+                                <a href="productos.html" class="btn-babyshop">Ver catálogo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- flechas -->
+        <div class="controles controles1">
+            <label for="slide3" class="carousel-control-prev">&#10094;</label>
+            <label for="slide2" class="carousel-control-next">&#10095;</label>
+        </div>
+        <div class="controles controles2">
+            <label for="slide1" class="carousel-control-prev">&#10094;</label>
+            <label for="slide3" class="carousel-control-next">&#10095;</label>
+        </div>
+        <div class="controles controles3">
+            <label for="slide2" class="carousel-control-prev">&#10094;</label>
+            <label for="slide1" class="carousel-control-next">&#10095;</label>
+        </div>
+
+        <!-- puntos -->
+        <ol class="carousel-indicators">
+            <li><label for="slide1" class="punto punto1"></label></li>
+            <li><label for="slide2" class="punto punto2"></label></li>
+            <li><label for="slide3" class="punto punto3"></label></li>
+        </ol>
+
+    </div>
+
+</main>
+<!-- /Main -->
+
+<div class="boton-catalogo">
+    <a href="productos.html" class="btn-info">
+        VER PRODUCTOS
+    </a>
+</div>
+
+<!-- CUENTA REGRESIVA -->
+<section class="contador-oferta">
+    <p class="saludo" id="saludo-hora">¡Hola!</p>
+    <h2>⏰ Cupón AREQUIPEÑO: 10% de descuento</h2>
+    <p>La promoción termina el 10 de diciembre. Te quedan:</p>
+
+    <div id="contador">
+        <div class="reloj">
+            <div><span id="cr-dias">00</span><small>días</small></div>
+            <div><span id="cr-horas">00</span><small>horas</small></div>
+            <div><span id="cr-minutos">00</span><small>minutos</small></div>
+            <div><span id="cr-segundos">00</span><small>segundos</small></div>
+        </div>
+    </div>
+
+    <button type="button" class="btn-copiar" id="btn-copiar-cupon">📋 Copiar cupón</button>
+</section>
+
+<!-- FLEXBOX: BENEFICIOS -->
+<section class="beneficios">
+    <h2>¿Por qué comprar en BabyShop?</h2>
+
+    <div class="contenedor-flex">
+        <div class="tarjeta">
+            <h3>🚚 Envío gratis</h3>
+            <p>En compras mayores a S/250.00 en Hunter - Arequipa.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>🎟️ Cupones</h3>
+            <p>30% en tu primera compra al registrarte y S/30 OFF con POWERPAY30.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>👶 Productos seguros</h3>
+            <p>Marcas reconocidas como Infanti, Maxi Cosi y Safety 1st.</p>
+        </div>
+        <div class="tarjeta">
+            <h3>💬 Atención cercana</h3>
+            <p>Resolvemos tus dudas por nuestro formulario de contacto.</p>
+        </div>
+    </div>
+</section>
+
+<br>
+<hr>
+<br>
+
+<table border="0" width="100%" cellpadding="10" class="tabla-inicio">
+    <tr valign="top">
+
+        <td width="22%" class="lateral">
+
+            <div class="filtros">
+
+            <h3>Filtrar productos</h3>
+
+            <ul>
+                <li class="li">
+                    <strong>Categoría</strong>
+
+                    <ul>
+                            <li><a href="productos.html#coches">Coches</a></li>
+                            <li><a href="productos.html#travel">Coches con asiento</a></li>
+                            <li><a href="productos.html#sillas">Sillas de auto</a></li>
+                            <li><a href="productos.html#lactancia">Lactancia</a></li>
+                            <li><a href="productos.html#dormitorio">Dormitorio</a></li>
+                            <li><a href="productos.html#higiene">Higiene y salud</a></li>
+                            <li><a href="productos.html#jugueteria">Juguetería</a></li>
+                    </ul>
+                </li>
+                <li class="li">
+                    <strong>Marca</strong>
+
+                    <ul>
+                            <li><a href="productos.html">Infanti</a></li>
+                            <li><a href="productos.html">Maternelle</a></li>
+                            <li><a href="productos.html">Maxi Cosi</a></li>
+                            <li><a href="productos.html">QPlay</a></li>
+                            <li><a href="productos.html">Safety 1st</a></li>
+                            <li><a href="productos.html">Baby Kit</a></li>
+                            <li><a href="productos.html">Huggies</a></li>
+                            <li><a href="productos.html">Joie</a></li>
+                    </ul>
+                </li>
+                <li class="li">
+                    <strong>Tipo de Producto</strong>
+
+                    <ul>
+                            <li><a href="productos.html">Accesorios de Coche</a></li>
+                            <li><a href="productos.html">Coche Paseo</a></li>
+                            <li><a href="productos.html">Travel System</a></li>
+                    </ul>
+                </li>
+                <li class="li">
+                    <strong>Edad de usuario aproximado</strong>
+
+                    <ul>
+                            <li><a href="productos.html">0 Meses+</a></li>
+                            <li><a href="productos.html">6 Meses+</a></li>
+                            <li><a href="productos.html">9 Meses+</a></li>
+                            <li><a href="productos.html">12 Meses+</a></li>
+                    </ul>
+                </li>
+                <li class="li">
+                    <strong>Recomendación según Peso</strong>
+
+                    <ul>
+                            <li><a href="productos.html">0 a 15kg</a></li>
+                            <li><a href="productos.html">0 a 18kg</a></li>
+                            <li><a href="productos.html">0 a 20kg</a></li>
+                            <li><a href="productos.html">0 a 22kg</a></li>
+                            <li><a href="productos.html">Hasta 15kg</a></li>
+                    </ul>
+                </li>
+                <li class="li">
+                    <strong>Precio</strong>
+
+                    <ul>
+                            <li><a href="productos.html">Menos de S/100</a></li>
+                            <li><a href="productos.html">S/100 a S/500</a></li>
+                            <li><a href="productos.html">Más de S/500</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            </div>
+        </td>
+
+        <td width="78%">
+
+            <table border="1" width="100%" cellpadding="10" cellspacing="5" align="center" class="tabla-destacados">
+
+                <tr align="center">
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-40% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIR.jpg"
+                             width="120"
+                             height="120"
+                             alt="Coche">
+
+                        <br>
+
+                        <small>INFANTI</small>
+
+                        <br>
+
+                        <b>Coche Paseo Zuri 360°</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 1,099.00
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 659.40</b>
+                        </font>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-30% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIGB.jpg"
+                             width="120"
+                             height="120"
+                             alt="Coche">
+
+                        <br>
+
+                        <small>INFANTI</small>
+
+                        <br>
+
+                        <b>Coches Travel System F80</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 1,699.00
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 1,189.30</b>
+                        </font>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIF.jpg"
+                             width="120"
+                             height="120"
+                             alt="Coche">
+
+                        <br>
+
+                        <small>INFANTI</small>
+
+                        <br>
+
+                        <b>Coche Bastón Pipa</b>
+
+                        <br><br>
+
+                        <b>S/ 399.00</b>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-10% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIG.jpg"
+                             width="120"
+                             height="120"
+                             alt="Coche">
+
+                        <br>
+
+                        <small>INFANTI</small>
+
+                        <br>
+
+                        <b>Coche Paseo Nino</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 449.00
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 404.10</b>
+                        </font>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                </tr>
+
+                <tr align="center">
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-30% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/InfantiSillaAutoNegroAzul.webp"
+                             width="120"
+                             height="120"
+                             alt="Silla de Auto Negro y Azul">
+
+                        <br>
+
+                        <small>INFANTI</small>
+
+                        <br>
+
+                        <b>Silla de Auto Negro y Azul</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 699.00
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 489.30</b>
+                        </font>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaCorralCircusAzul.webp"
+                             width="120"
+                             height="120"
+                             alt="Cuna Corral Circus Azul">
+
+                        <br>
+
+                        <small>BABYSHOP</small>
+
+                        <br>
+
+                        <b>Cuna Corral Circus Azul</b>
+
+                        <br>
+
+                        <br>
+
+                        <b>S/ 379.00</b>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-20% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia3.webp"
+                             width="120"
+                             height="120"
+                             alt="Cojín de Lactancia con Respaldo">
+
+                        <br>
+
+                        <small>BABYSHOP</small>
+
+                        <br>
+
+                        <b>Cojín de Lactancia con Respaldo</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 129.90
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 103.92</b>
+                        </font>
+
+                        <br>
+
+                        <font color="gray">
+                            Envío gratis desde S/250
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-20% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusical1.webp"
+                             width="120"
+                             height="120"
+                             alt="Gimnasio Musical 5 en 1">
+
+                        <br>
+
+                        <small>BABYSHOP</small>
+
+                        <br>
+
+                        <b>Gimnasio Musical 5 en 1</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 199.90
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 159.92</b>
+                        </font>
+
+                        <br>
+
+                        <font color="gray">
+                            Envío gratis desde S/250
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                </tr>
+
+                <tr align="center">
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-10% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesXXG.jpg"
+                             width="120"
+                             height="120"
+                             alt="Pañales Soft Comfort XXG x74">
+
+                        <br>
+
+                        <small>HUGGIES</small>
+
+                        <br>
+
+                        <b>Pañales Soft Comfort XXG x74</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 89.90
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 80.91</b>
+                        </font>
+
+                        <br>
+
+                        <font color="gray">
+                            Envío gratis desde S/250
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/EXTRACTOR/ExtractorElectricoManosLibres.webp"
+                             width="120"
+                             height="120"
+                             alt="Extractor Manos Libres">
+
+                        <br>
+
+                        <small>MOMCOZY</small>
+
+                        <br>
+
+                        <b>Extractor Manos Libres</b>
+
+                        <br>
+
+                        <br>
+
+                        <b>S/ 599.00</b>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-20% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CorralIllusionJoie.webp"
+                             width="120"
+                             height="120"
+                             alt="Corral Illusion">
+
+                        <br>
+
+                        <small>JOIE</small>
+
+                        <br>
+
+                        <b>Corral Illusion</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 549.00
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 439.20</b>
+                        </font>
+
+                        <br>
+
+                        <font color="green">
+                            ¡Envío gratis!
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                    <td width="25%">
+                        <font color="red">
+                            <b>-20% dcto</b>
+                        </font>
+
+                        <br>
+
+                        <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasNinet.webp"
+                             width="120"
+                             height="120"
+                             alt="Toallitas Húmedas x240">
+
+                        <br>
+
+                        <small>NINET</small>
+
+                        <br>
+
+                        <b>Toallitas Húmedas x240</b>
+
+                        <br>
+
+                        <strike>
+                            <font color="gray">
+                                S/ 29.90
+                            </font>
+                        </strike>
+
+                        <br>
+
+                        <font color="red">
+                            <b>S/ 23.92</b>
+                        </font>
+
+                        <br>
+
+                        <font color="gray">
+                            Envío gratis desde S/250
+                        </font>
+
+                        <br><br>
+
+                        <form action="carrito.html" class="form-agregar">
+                            <button type="submit" class="btn-agregar">
+                            AGREGAR AL CARRITO
+                        </button>
+                        </form>
+                    </td>
+
+                </tr>
+
+            </table>
+        </td>
+
+    </tr>
+</table>
+
+<!-- GRID: CATEGORIAS -->
+<section class="categorias">
+    <h2>Compra por categoría</h2>
+
+    <div class="contenedor-grid">
+        <a href="productos.html#sillas" class="categoria">
+            <span>🚗</span>
+            <h3>Sillas de auto</h3>
+            <p>Viaja seguro con tu bebé</p>
+        </a>
+        <a href="productos.html#lactancia" class="categoria">
+            <span>🍼</span>
+            <h3>Lactancia</h3>
+            <p>Biberones, extractores y más</p>
+        </a>
+        <a href="productos.html#dormitorio" class="categoria">
+            <span>🛏️</span>
+            <h3>Dormitorio</h3>
+            <p>Cunas, colchones y cobijas</p>
+        </a>
+        <a href="productos.html#higiene" class="categoria">
+            <span>🧴</span>
+            <h3>Higiene y salud</h3>
+            <p>Cuidado diario para tu bebé</p>
+        </a>
+        <a href="productos.html#jugueteria" class="categoria">
+            <span>🧸</span>
+            <h3>Juguetería</h3>
+            <p>Juguetes según su edad</p>
+        </a>
+        <a href="productos.html" class="categoria">
+            <span>🏷️</span>
+            <h3>Ofertas</h3>
+            <p>Descuentos de hasta 40%</p>
+        </a>
+    </div>
+</section>
+
+<hr>
+
+<div class="boton-catalogo">
+    <a href="frames.html" class="btn-info">
+        VER MULTIMEDIA
+    </a>
+</div>
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/index.js"></script>
+
+</body>
+</html>

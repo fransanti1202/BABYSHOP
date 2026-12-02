@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Música, horario, cupones y costo de envío de BabyShop.">
+    <meta name="keywords" content="BabyShop, cupones, horario, envíos Arequipa">
+    <meta name="author" content="BabyShop">
+    <title>Música y promociones | BabyShop</title>
+    <link rel="stylesheet" href="../ESTILOS/frame3.css">
+</head>
+
+<body bgcolor="#f3f8fb">
+
+    <!-- MÚSICA -->
+    <div class="caja musica">
+        <h3>🎵 Música de la tienda</h3>
+        <audio controls>
+            <source src="../AUDIO/Juice Newton - Queen Of Hearts.mp3" type="audio/mpeg">
+            Tu navegador no puede reproducir el audio.
+        </audio>
+        <small>Juice Newton - Queen Of Hearts</small>
+    </div>
+
+    <!-- HORARIO -->
+    <div class="caja">
+        <h3>🕒 Horario de atención</h3>
+        <p class="estado-tienda" id="estado-tienda">-</p>
+        <table class="horario" id="tabla-horario">
+            <tr><td>Lunes a Viernes</td><td>9:00 - 20:00</td></tr>
+            <tr><td>Sábados</td><td>9:00 - 18:00</td></tr>
+            <tr><td>Domingos</td><td>10:00 - 14:00</td></tr>
+        </table>
+        <p class="direccion">📍 Jacobo Hunter - Arequipa</p>
+    </div>
+
+    <!-- CUPONES -->
+    <div class="caja">
+        <h3>🎟️ Cupones vigentes</h3>
+        <ul class="cupones" id="lista-cupones">
+            <li><b>AREQUIPEÑO</b> <span>Precios más bajos hasta el 10 de diciembre</span> <button type="button" data-cupon="AREQUIPEÑO">Copiar</button></li>
+            <li><b>POWERPAY30</b> <span>S/30 de descuento en tu compra</span> <button type="button" data-cupon="POWERPAY30">Copiar</button></li>
+            <li><b>REGÍSTRATE</b> <span>30% en tu primera compra</span> <button type="button" data-cupon="REGÍSTRATE">Copiar</button></li>
+        </ul>
+        <p class="cuenta-regresiva" id="cuenta-regresiva"></p>
+        <a href="../HTML/registro.html" target="_top" class="btn-mini">CREAR MI CUENTA</a>
+    </div>
+
+    <!-- ENVÍO -->
+    <div class="caja">
+        <h3>🚚 ¿Cuánto cuesta tu envío?</h3>
+        <form id="form-envio-frame" class="form-envio-frame">
+            <label for="distrito-frame">Distrito</label>
+            <select id="distrito-frame">
+                <option value="hunter">Jacobo Hunter</option>
+                <option value="cercado">Arequipa (Cercado)</option>
+                <option value="cayma">Cayma</option>
+                <option value="yanahuara">Yanahuara</option>
+                <option value="paucarpata">Paucarpata</option>
+                <option value="cerro">Cerro Colorado</option>
+                <option value="otro">Otro distrito</option>
+            </select>
+            <label for="monto-frame">Monto de tu compra (S/)</label>
+            <input type="number" id="monto-frame" min="1" step="0.01" placeholder="Ej: 180">
+            <button type="submit">Calcular</button>
+        </form>
+        <p class="resultado-envio-frame" id="resultado-envio-frame"></p>
+        <a href="../HTML/envios.html" target="_top" class="enlace-frame">Ver tarifas y devoluciones ›</a>
+    </div>
+
+    <!-- BABY SHOWER -->
+    <div class="caja destacada">
+        <h3>🎀 ¿Tienes un Baby Shower?</h3>
+        <p>Arma tu lista de regalos y compártela con tu familia.</p>
+        <a href="../HTML/babyshower.html" target="_top" class="btn-mini">CREAR MI LISTA</a>
+    </div>
+
+    <a href="../HTML/reclamaciones.html" target="_top" class="libro-frame">
+        <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png" alt="Libro de reclamaciones">
+    </a>
+
+<script src="../JS/frame3.js"></script>
+
+</body>
+</html>

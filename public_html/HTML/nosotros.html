@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce BabyShop: nuestra misión, visión y valores como tienda de productos para bebés en Arequipa.">
+    <meta name="keywords" content="nosotros, misión, visión, valores, tienda de bebés Arequipa">
+    <meta name="author" content="BabyShop">
+    <title>Nosotros | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/nosotros.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<div class="container nosotros">
+
+    <h1>Nosotros</h1>
+
+    <h2>¿Quiénes somos?</h2>
+
+    <p>
+        BabyShop es una tienda pensada para ofrecer productos para bebés y niños.
+        Buscamos que los padres puedan revisar productos, precios y promociones
+        de una forma sencilla.
+    </p>
+
+    <!-- BABYSHOP EN NÚMEROS -->
+    <section class="cifras" aria-label="BabyShop en números">
+        <div class="cifra"><b data-meta="48">0</b><span>productos en catálogo</span></div>
+        <div class="cifra"><b data-meta="6">0</b><span>categorías para tu bebé</span></div>
+        <div class="cifra"><b data-meta="7">0</b><span>distritos con envío</span></div>
+        <div class="cifra"><b data-meta="12">0</b><span>meses de garantía en coches y sillas</span></div>
+    </section>
+
+    <!-- PESTAÑAS: MISION, VISION Y VALORES -->
+    <div class="pestanas" id="pestanas" role="tablist">
+        <button type="button" class="pestana activa" role="tab" aria-selected="true">Misión</button>
+        <button type="button" class="pestana" role="tab" aria-selected="false">Visión</button>
+        <button type="button" class="pestana" role="tab" aria-selected="false">Valores</button>
+    </div>
+
+    <!-- GRID: MISION, VISION Y VALORES -->
+    <div class="contenedor-grid" id="tarjetas-nosotros">
+
+        <div class="tarjeta">
+            <h2>Misión</h2>
+
+            <p>
+                Ofrecer productos útiles y seguros para bebés, dando una atención
+                sencilla y accesible para nuestros clientes.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Visión</h2>
+
+            <p>
+                Ser una tienda reconocida en Arequipa por brindar variedad de productos
+                para bebés y una buena atención.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Valores</h2>
+
+            <ul>
+                <li>Responsabilidad</li>
+                <li>Respeto</li>
+                <li>Buena atención</li>
+                <li>Confianza</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="btn-volver">
+        Volver al inicio
+    </a>
+
+</div>
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/nosotros.js"></script>
+
+</body>
+</html>

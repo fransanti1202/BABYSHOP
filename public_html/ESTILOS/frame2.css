@@ -1,0 +1,269 @@
+/* =====================================================================
+   FRAME2.CSS - BabyShop
+   ===================================================================== */
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-400.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-700.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-800.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 10px 15px 25px 15px;
+    color: #2c3e50;
+}
+
+h2 {
+    margin: 8px 0 12px 0;
+}
+
+/* =====================================================
+   VIDEO
+   ===================================================== */
+
+.contenedor-video video {
+    max-width: 100%;
+    border-radius: 12px;
+    background-color: black;
+}
+
+.controles-video {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.controles-video button {
+    border: none;
+    background-color: #5c8297;
+    color: white;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.controles-video button:hover {
+    background-color: #17a2b8;
+}
+
+.texto-video {
+    color: #5c8297;
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #2c3e50;
+    border-left: 4px solid #ff9a9e;
+    padding-left: 10px;
+    margin: 25px 0 12px 0;
+}
+
+/* =====================================================
+   GRID: PRODUCTOS DEL VIDEO
+   ===================================================== */
+
+.mini-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.mini-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #d6e9f5;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.mini-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.mini-card strike {
+    color: gray;
+    font-size: 12px;
+}
+
+.mini-card .precio {
+    color: #e8505b;
+    font-weight: 800;
+}
+
+.dcto {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #e8505b;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.btn-mini,
+.btn-catalogo {
+    display: inline-block;
+    border: none;
+    background-color: #5c8297;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-mini {
+    margin-top: auto;
+}
+
+.btn-mini:hover,
+.btn-catalogo:hover {
+    background-color: #4a6b7d;
+}
+
+.btn-mini.agregado {
+    background-color: #1e8449;
+}
+
+.ver-detalle {
+    color: #17a2b8;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.ver-detalle:hover {
+    text-decoration: underline;
+}
+
+.btn-catalogo {
+    margin: 25px 0 0 0;
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+/* =====================================================
+   GRID: CATEGORÍAS
+   ===================================================== */
+
+.categorias-frame {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.categorias-frame a {
+    text-align: center;
+    padding: 12px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    color: #2c3e50;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.categorias-frame a:hover {
+    background-color: #d6e9f5;
+}
+
+/* =====================================================
+   MEDIA QUERIES
+   ===================================================== */
+
+@media screen and (max-width: 800px) {
+    .mini-productos,
+    .categorias-frame {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================================
+   GIRO DE LA IMAGEN DEL PRODUCTO
+   ===================================================== */
+
+.mini-card img {
+    transition: transform 0.5s ease;
+}
+
+.mini-card:hover img {
+    transform: rotate(45deg) scale(0.72);
+}
+
+/* =====================================================
+   TARJETA QUE SOBRESALE
+   ===================================================== */
+
+.mini-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mini-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(44, 62, 80, 0.18);
+}
+
+/* =====================================================
+   TRANSFORMACIONES EN BOTONES
+   ===================================================== */
+
+.btn-mini,
+.btn-catalogo,
+.controles-video button,
+.categorias-frame a {
+    transition: all 0.25s ease;
+}
+
+.btn-mini:hover,
+.btn-catalogo:hover,
+.controles-video button:hover,
+.categorias-frame a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(44, 62, 80, 0.18);
+}
+
+.btn-mini:active,
+.btn-catalogo:active,
+.controles-video button:active,
+.categorias-frame a:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}

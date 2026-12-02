@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculadoras para papás: talla de pañal, cuotas, paquetes de pañales y juguete ideal según la edad.">
+    <meta name="keywords" content="calculadora talla de pañal, simulador de cuotas, juguetes por edad, BabyShop">
+    <meta name="author" content="BabyShop">
+    <title>Herramientas para papás | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/herramientas.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<!-- Main -->
+<main>
+
+    <h1 class="titulo-pagina">🧰 Herramientas para papás</h1>
+    <p class="subtitulo-pagina">Calculadoras y ayudas para planificar las compras de tu bebé</p>
+
+    
+    <div class="grid-herramientas">
+
+        <!-- 2. CALCULADORA DE COMPRA -->
+        <section class="herramienta">
+            <h3>🧮 Calculadora de compra</h3>
+            <p>Calcula el total con descuento, IGV y envío.</p>
+
+            <div class="campos">
+                <div>
+                    <label for="calc-precio">Precio unitario (S/)</label>
+                    <input type="number" id="calc-precio" min="0" step="0.01" value="129.90">
+                </div>
+                <div>
+                    <label for="calc-cantidad">Cantidad</label>
+                    <input type="number" id="calc-cantidad" min="1" value="2">
+                </div>
+                <div>
+                    <label for="calc-descuento">Descuento (%)</label>
+                    <input type="number" id="calc-descuento" min="0" max="100" value="20">
+                </div>
+                <div>
+                    <label for="calc-distrito">Distrito</label>
+                    <select id="calc-distrito">
+                        <option value="hunter">Jacobo Hunter</option>
+                        <option value="cercado">Arequipa (Cercado)</option>
+                        <option value="cayma">Cayma</option>
+                        <option value="otro">Otro distrito</option>
+                    </select>
+                </div>
+                <label class="check"><input type="checkbox" id="calc-cliente"> Soy cliente registrado</label>
+            </div>
+
+            <button type="button" class="btn-herramienta" id="btn-calcular">Calcular total</button>
+            <div class="resultado" id="resultado-compra"></div>
+        </section>
+
+        <!-- 3. TALLA DE PAÑAL -->
+        <section class="herramienta">
+            <h3>👶 Talla de pañal ideal</h3>
+            <p>Escribe el peso de tu bebé y te decimos qué talla usar (valores referenciales).</p>
+
+            <div class="campos">
+                <div>
+                    <label for="peso-bebe">Peso del bebé (kg)</label>
+                    <input type="number" id="peso-bebe" min="0" step="0.1" placeholder="Ej: 8.5">
+                </div>
+            </div>
+
+            <button type="button" class="btn-herramienta" id="btn-talla">Buscar talla</button>
+            <div class="resultado" id="resultado-talla"></div>
+
+            <!-- TABLA GENERADA CON UN FOR ANIDADO -->
+            <table id="tabla-tallas"></table>
+        </section>
+
+        <!-- 4. JUGUETE SEGÚN LA EDAD -->
+        <section class="herramienta">
+            <h3>🧸 Juguete según la edad</h3>
+            <p>Te recomendamos un juguete de nuestra tienda según los meses de tu bebé.</p>
+
+            <div class="campos">
+                <div>
+                    <label for="meses-bebe">Edad (meses)</label>
+                    <input type="number" id="meses-bebe" min="0" max="72" placeholder="Ej: 7">
+                </div>
+                <div>
+                    <label for="presupuesto-juguete">Presupuesto (S/) opcional</label>
+                    <input type="number" id="presupuesto-juguete" min="0" placeholder="Ej: 150">
+                </div>
+            </div>
+
+            <button type="button" class="btn-herramienta" id="btn-juguete">Recomendar</button>
+            <div class="resultado" id="resultado-juguete"></div>
+        </section>
+
+        <!-- 5. SIMULADOR DE CUOTAS -->
+        <section class="herramienta">
+            <h3>💳 Simulador de cuotas</h3>
+            <p>Mira cuánto pagarías cada mes con tarjeta de crédito.</p>
+
+            <div class="campos">
+                <div>
+                    <label for="cuota-monto">Monto de la compra (S/)</label>
+                    <input type="number" id="cuota-monto" min="50" step="0.01" value="1189.30">
+                </div>
+                <div>
+                    <label for="cuota-numero">Número de cuotas</label>
+                    <select id="cuota-numero">
+                        <option value="1">1 cuota</option>
+                        <option value="3" selected>3 cuotas (sin intereses)</option>
+                        <option value="6">6 cuotas</option>
+                        <option value="12">12 cuotas</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" class="btn-herramienta" id="btn-cuotas">Simular</button>
+            <div class="resultado" id="resultado-cuotas"></div>
+        </section>
+
+        <!-- 6. PAQUETES DE PAÑALES -->
+        <section class="herramienta">
+            <h3>📦 ¿Cuántos paquetes necesito?</h3>
+            <p>Calcula cuántos paquetes de pañales comprar para un periodo.</p>
+
+            <div class="campos">
+                <div>
+                    <label for="panales-dia">Pañales por día</label>
+                    <input type="number" id="panales-dia" min="1" value="8">
+                </div>
+                <div>
+                    <label for="panales-paquete">Pañales por paquete</label>
+                    <input type="number" id="panales-paquete" min="1" value="74">
+                </div>
+                <div>
+                    <label for="panales-dias">Días</label>
+                    <input type="number" id="panales-dias" min="1" value="30">
+                </div>
+            </div>
+
+            <button type="button" class="btn-herramienta" id="btn-paquetes">Calcular</button>
+            <div class="resultado" id="resultado-paquetes"></div>
+        </section>
+
+    </div>
+
+</main>
+<!-- /Main -->
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/herramientas.js"></script>
+
+</body>
+</html>

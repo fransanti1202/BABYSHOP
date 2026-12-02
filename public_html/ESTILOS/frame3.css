@@ -1,0 +1,274 @@
+/* =====================================================================
+   FRAME3.CSS - BabyShop
+   ===================================================================== */
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-400.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-700.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-800.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 10px;
+    color: #2c3e50;
+}
+
+/* =====================================================
+   CAJAS DEL LATERAL
+   ===================================================== */
+
+.caja {
+    background-color: white;
+    border-radius: 12px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+}
+
+.caja h3 {
+    margin: 0 0 8px 0;
+    color: #e8505b;
+    font-size: 16px;
+}
+
+.caja p {
+    margin: 6px 0;
+}
+
+.musica {
+    text-align: center;
+}
+
+.musica audio {
+    width: 100%;
+}
+
+.musica small {
+    color: #5c8297;
+}
+
+.destacada {
+    background: linear-gradient(120deg, #ffe3e6 0%, #e3f4f6 100%);
+}
+
+/* horario */
+
+.estado-tienda {
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.estado-tienda.abierto {
+    background-color: #e8f8ef;
+    color: #1e8449;
+}
+
+.estado-tienda.pronto {
+    background-color: #fff6dc;
+    color: #9a7000;
+}
+
+.estado-tienda.cerrado {
+    background-color: #fdecee;
+    color: #c0392b;
+}
+
+.horario {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.horario td {
+    padding: 4px 6px;
+}
+
+.horario td:last-child {
+    text-align: right;
+    font-weight: 700;
+}
+
+.horario tr.hoy td {
+    background-color: aliceblue;
+    color: #17a2b8;
+}
+
+.direccion {
+    color: #5c8297;
+}
+
+/* cupones */
+
+.cupones {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 8px 0;
+}
+
+.cupones li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    padding: 6px 0;
+    border-bottom: 1px dashed #eef3f6;
+}
+
+.cupones b {
+    background-color: #fff6dc;
+    border: 1px dashed #e0a800;
+    padding: 1px 6px;
+    font-size: 12px;
+}
+
+.cupones span {
+    flex: 1;
+    font-size: 13px;
+}
+
+.cupones button {
+    border: 1px solid #17a2b8;
+    background-color: white;
+    color: #17a2b8;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.cupones button:hover,
+.cupones button.copiado {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.cuenta-regresiva {
+    color: #5c8297;
+    font-size: 13px;
+}
+
+/* envio */
+
+.form-envio-frame {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-envio-frame label {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.form-envio-frame select,
+.form-envio-frame input {
+    padding: 7px;
+    border: 1px solid #c9dbe3;
+    border-radius: 6px;
+}
+
+.form-envio-frame button {
+    margin-top: 5px;
+    border: none;
+    background-color: #17a2b8;
+    color: white;
+    font-weight: 700;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.resultado-envio-frame:empty {
+    display: none;
+}
+
+.resultado-envio-frame {
+    background-color: aliceblue;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.resultado-envio-frame.error {
+    color: #c0392b;
+}
+
+.enlace-frame {
+    color: #17a2b8;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn-mini {
+    display: inline-block;
+    background-color: #5c8297;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 7px 10px;
+    border-radius: 8px;
+}
+
+.btn-mini:hover {
+    background-color: #4a6b7d;
+}
+
+.libro-frame {
+    display: block;
+    text-align: center;
+}
+
+.libro-frame img {
+    width: 150px;
+}
+
+/* =====================================================
+   TRANSFORMACIONES EN BOTONES
+   ===================================================== */
+
+.btn-mini,
+.cupones button,
+.form-envio-frame button {
+    transition: all 0.25s ease;
+}
+
+.btn-mini:hover,
+.cupones button:hover,
+.form-envio-frame button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(44, 62, 80, 0.18);
+}
+
+.btn-mini:active,
+.cupones button:active,
+.form-envio-frame button:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}

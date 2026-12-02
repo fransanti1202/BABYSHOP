@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administra tus datos, revisa tus pedidos y direcciones en tu cuenta BabyShop.">
+    <meta name="keywords" content="mi cuenta, mis pedidos, perfil, BabyShop">
+    <meta name="author" content="BabyShop">
+    <title>Mi cuenta | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/perfil.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<main class="perfil">
+
+    <h2>👤 Mi cuenta</h2>
+    <p class="perfil-saludo">¡Hola, <b>María</b>! Aquí puedes ver tus datos y tus pedidos.</p>
+
+    <!-- GRID: TARJETA Y DATOS -->
+    <div class="perfil-grid">
+
+        <!-- tarjeta del usuario -->
+        <aside class="perfil-tarjeta">
+            <div class="avatar">M</div>
+            <h3>María Pérez</h3>
+            <p>maria@correo.com</p>
+            <p>Cliente desde: Setiembre 2026</p>
+
+            <table class="perfil-resumen">
+                <tr>
+                    <td>Pedidos</td>
+                    <td><b>3</b></td>
+                </tr>
+                <tr>
+                    <td>Total comprado</td>
+                    <td><b>S/ 1,354.16</b></td>
+                </tr>
+                <tr>
+                    <td>Cupones</td>
+                    <td><b>2</b></td>
+                </tr>
+            </table>
+
+            <a href="#pedidos" class="btn-perfil">Ver mis pedidos</a>
+            <a href="login.html" class="btn-perfil btn-salir">Cerrar sesión</a>
+        </aside>
+
+        <!-- datos personales -->
+        <section class="perfil-datos">
+
+            <h3>Datos personales</h3>
+
+            <form action="#" class="form-grid" id="form-perfil">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" value="María">
+                </div>
+
+                <div class="form-group">
+                    <label for="apellido">Apellido:</label>
+                    <input type="text" id="apellido" name="apellido" value="Pérez">
+                </div>
+
+                <div class="form-group">
+                    <label for="dni">DNI:</label>
+                    <input type="text" id="dni" name="dni" placeholder="8 dígitos" maxlength="8">
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Celular:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="987 654 321">
+                </div>
+
+                <div class="form-group completo">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" value="maria@correo.com">
+                </div>
+
+                <h3 class="completo">Dirección de envío</h3>
+
+                <div class="form-group">
+                    <label for="distrito">Distrito:</label>
+                    <select id="distrito" name="distrito">
+                        <option>Jacobo Hunter</option>
+                        <option>Arequipa (Cercado)</option>
+                        <option>Cayma</option>
+                        <option>Cerro Colorado</option>
+                        <option>José Luis Bustamante y Rivero</option>
+                        <option>Paucarpata</option>
+                        <option>Socabaya</option>
+                        <option>Yanahuara</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="direccion">Dirección:</label>
+                    <input type="text" id="direccion" name="direccion" placeholder="Av. / Calle y número">
+                </div>
+
+                <div class="form-group completo">
+                    <label for="referencia">Referencia:</label>
+                    <input type="text" id="referencia" name="referencia" placeholder="Ej: frente al parque">
+                </div>
+
+                <button type="submit">Guardar cambios</button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+    <!-- HISTORIAL DE PEDIDOS -->
+    <section id="pedidos" class="pedidos">
+
+        <h3>📦 Historial de pedidos</h3>
+
+        <!-- FILTROS DE PEDIDOS -->
+        <div class="filtros-pedidos">
+            <label for="filtro-estado">Estado</label>
+            <select id="filtro-estado">
+                <option value="todos">Todos</option>
+                <option value="preparacion">En preparación</option>
+                <option value="camino">En camino</option>
+                <option value="entregado">Entregado</option>
+                <option value="cancelado">Cancelado</option>
+            </select>
+
+            <label for="orden-pedidos">Ordenar por</label>
+            <select id="orden-pedidos">
+                <option value="recientes">Más recientes</option>
+                <option value="antiguos">Más antiguos</option>
+                <option value="mayor">Mayor total</option>
+                <option value="menor">Menor total</option>
+            </select>
+
+            <span class="resumen-pedidos" id="resumen-pedidos"></span>
+        </div>
+
+        <table class="tabla-pedidos" id="tabla-pedidos">
+            <thead>
+                <tr>
+                    <th>N° Pedido</th>
+                    <th>Fecha</th>
+                    <th>Productos</th>
+                    <th>Total</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpo-pedidos">
+                <tr>
+                    <td>#BS-0153</td>
+                    <td>10/10/2026</td>
+                    <td>2</td>
+                    <td><b>S/ 593.22</b></td>
+                    <td><span class="estado en-camino">En camino</span></td>
+                </tr>
+                <tr>
+                    <td>#BS-0121</td>
+                    <td>22/09/2026</td>
+                    <td>3</td>
+                    <td><b>S/ 760.94</b></td>
+                    <td><span class="estado entregado">Entregado</span></td>
+                </tr>
+                <tr>
+                    <td>#BS-0098</td>
+                    <td>05/09/2026</td>
+                    <td>1</td>
+                    <td><b>S/ 1,189.30</b></td>
+                    <td><span class="estado cancelado">Cancelado</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>🔎 Detalle de mis pedidos</h3>
+        <p class="perfil-ayuda" id="ayuda-detalle">Haz clic en un pedido para ver qué compraste.</p>
+
+        <!-- DETALLE DE PEDIDOS -->
+        <details class="pedido" open>
+            <summary>Pedido #BS-0153 — 10/10/2026 — <span class="estado en-camino">En camino</span></summary>
+            <ul class="pedido-items">
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia3.webp" alt="Cojín">
+                    <span>Cojín de Lactancia con Respaldo x1</span>
+                    <b>S/ 103.92</b>
+                </li>
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/InfantiSillaAutoNegroAzul.webp" alt="Silla">
+                    <span>Silla de Auto Negro y Azul x1</span>
+                    <b>S/ 489.30</b>
+                </li>
+            </ul>
+            <p class="pedido-total">Envío: <span class="gratis">¡Gratis!</span> | Total: <b>S/ 593.22</b> | Llega: 14/10/2026</p>
+        </details>
+
+        <details class="pedido">
+            <summary>Pedido #BS-0121 — 22/09/2026 — <span class="estado entregado">Entregado</span></summary>
+            <ul class="pedido-items">
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesXXG.jpg" alt="Pañales">
+                    <span>Pañales Soft Comfort XXG x74 x2</span>
+                    <b>S/ 161.82</b>
+                </li>
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CorralIllusionJoie.webp" alt="Corral">
+                    <span>Corral Illusion x1</span>
+                    <b>S/ 439.20</b>
+                </li>
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusical1.webp" alt="Gimnasio">
+                    <span>Gimnasio Musical 5 en 1 x1</span>
+                    <b>S/ 159.92</b>
+                </li>
+            </ul>
+            <p class="pedido-total">Envío: <span class="gratis">¡Gratis!</span> | Total: <b>S/ 760.94</b> | Entregado: 25/09/2026</p>
+        </details>
+
+        <details class="pedido">
+            <summary>Pedido #BS-0098 — 05/09/2026 — <span class="estado cancelado">Cancelado</span></summary>
+            <ul class="pedido-items">
+                <li>
+                    <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIGB.jpg" alt="Coche F80">
+                    <span>Coches Travel System F80 x1</span>
+                    <b>S/ 1,189.30</b>
+                </li>
+            </ul>
+            <p class="pedido-total">Pedido cancelado por el cliente. Se devolvió el dinero.</p>
+        </details>
+
+    </section>
+
+    <!-- FLEXBOX: MIS CUPONES -->
+    <section class="mis-cupones">
+        <h3>🎟️ Mis cupones</h3>
+        <div class="contenedor-flex">
+            <div class="tarjeta">
+                <h3>AREQUIPEÑO</h3>
+                <p>Precios más bajos. Vence el 10/12/2026.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>POWERPAY30</h3>
+                <p>S/30 OFF en tu próxima compra.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/perfil.js"></script>
+
+</body>
+</html>

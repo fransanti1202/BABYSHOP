@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo completo de BabyShop: coches, sillas de auto, lactancia, dormitorio, higiene, salud y juguetería para bebés.">
+    <meta name="keywords" content="catálogo bebés, coches, sillas de auto, cunas, extractores, pañales, juguetes">
+    <meta name="author" content="BabyShop">
+    <title>Catálogo de productos | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/productos.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<main class="catalogo">
+
+    <h2>Catálogo Oficial de Productos</h2>
+
+    <hr>
+
+    <h2>Todos nuestros productos</h2>
+    <p>Elige una categoría:</p>
+
+    <!-- BUSCADOR Y FILTROS -->
+    <div class="barra-busqueda">
+        <div class="campo-buscar">
+            <label for="buscar">🔎 Buscar producto o marca</label>
+            <input type="search" id="buscar" placeholder="Ej: coche, Infanti, pañales...">
+        </div>
+        <div>
+            <label for="filtro-precio">Precio</label>
+            <select id="filtro-precio">
+                <option value="todos">Todos</option>
+                <option value="menos100">Menos de S/100</option>
+                <option value="100a500">S/100 a S/500</option>
+                <option value="mas500">Más de S/500</option>
+            </select>
+        </div>
+        <div>
+            <label for="ordenar">Ordenar por</label>
+            <select id="ordenar">
+                <option value="original">Destacados</option>
+                <option value="precio-menor">Precio: menor a mayor</option>
+                <option value="precio-mayor">Precio: mayor a menor</option>
+                <option value="descuento">Mayor descuento</option>
+                <option value="nombre">Nombre (A - Z)</option>
+            </select>
+        </div>
+        <label class="check"><input type="checkbox" id="solo-ofertas"> Solo ofertas</label>
+        <button type="button" id="btn-limpiar">Limpiar</button>
+    </div>
+    <p class="resultado-busqueda" id="resultado-busqueda"></p>
+
+    <!-- FLEXBOX: MENU DE CATEGORIAS -->
+    <nav class="menu-categorias">
+        <a href="#coches">Coches</a>
+        <a href="#travel">Coches con asiento (Travel System)</a>
+        <a href="#sillas">Sillas de auto</a>
+        <a href="#lactancia">Lactancia</a>
+        <a href="#dormitorio">Dormitorio</a>
+        <a href="#higiene">Higiene y salud</a>
+        <a href="#jugueteria">Juguetería</a>
+    </nav>
+
+    <!-- COCHES -->
+    <section id="coches" class="seccion-catalogo">
+
+        <h3>🚼 Coches</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <span class="etiqueta">-40% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIR.jpg" alt="Coche Paseo Zuri 360°">
+                <small>INFANTI</small>
+                <b>Coche Paseo Zuri 360°</b>
+                <strike>S/ 1,099.00</strike>
+                <span class="precio-oferta">S/ 659.40</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-30% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIGB.jpg" alt="Coches Travel System F80">
+                <small>INFANTI</small>
+                <b>Coches Travel System F80</b>
+                <strike>S/ 1,699.00</strike>
+                <span class="precio-oferta">S/ 1,189.30</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIF.jpg" alt="Coche Bastón Pipa">
+                <small>INFANTI</small>
+                <b>Coche Bastón Pipa</b>
+                <span class="precio-normal">S/ 399.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/CIG.jpg" alt="Coche Paseo Nino">
+                <small>INFANTI</small>
+                <b>Coche Paseo Nino</b>
+                <strike>S/ 449.00</strike>
+                <span class="precio-oferta">S/ 404.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHES/InfantiRosado.webp" alt="Coche Paseo Rosé">
+                <small>INFANTI</small>
+                <b>Coche Paseo Rosé</b>
+                <strike>S/ 899.00</strike>
+                <span class="precio-oferta">S/ 809.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- COCHES CON ASIENTO (TRAVEL SYSTEM) -->
+    <section id="travel" class="seccion-catalogo">
+
+        <h3>🚼 Coches con asiento (Travel System)</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHESCONASIENTO/InfantiNegro360ConAsiento.webp" alt="Travel System 360° Negro">
+                <small>INFANTI</small>
+                <b>Travel System 360° Negro</b>
+                <strike>S/ 1,899.00</strike>
+                <span class="precio-oferta">S/ 1,519.20</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHESCONASIENTO/InfantiNegroConAsiento.webp" alt="Travel System Urban Negro">
+                <small>INFANTI</small>
+                <b>Travel System Urban Negro</b>
+                <span class="precio-normal">S/ 1,499.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/COCHESCONASIENTO/InfantiRosado.webp" alt="Travel System Rosé">
+                <small>INFANTI</small>
+                <b>Travel System Rosé</b>
+                <strike>S/ 1,299.00</strike>
+                <span class="precio-oferta">S/ 1,169.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- SILLAS DE AUTO -->
+    <section id="sillas" class="seccion-catalogo">
+
+        <h3>🚗 Sillas de auto</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/BabyKitSillaAutoAzul.webp" alt="Silla de Auto Booster Azul">
+                <small>BABY KIT</small>
+                <b>Silla de Auto Booster Azul</b>
+                <strike>S/ 549.00</strike>
+                <span class="precio-oferta">S/ 439.20</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/BabyKitSillaAutoRojo.webp" alt="Silla de Auto Roja">
+                <small>BABY KIT</small>
+                <b>Silla de Auto Roja</b>
+                <span class="precio-normal">S/ 459.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/BabyKitSillaAutoRojoGris.jpg" alt="Silla de Auto Rojo y Gris">
+                <small>BABY KIT</small>
+                <b>Silla de Auto Rojo y Gris</b>
+                <strike>S/ 399.00</strike>
+                <span class="precio-oferta">S/ 359.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/BabyKitSillaAutoRosado.webp" alt="Silla de Auto Rosada">
+                <small>BABY KIT</small>
+                <b>Silla de Auto Rosada</b>
+                <span class="precio-normal">S/ 459.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-30% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/ASIENTOS/InfantiSillaAutoNegroAzul.webp" alt="Silla de Auto Negro y Azul">
+                <small>INFANTI</small>
+                <b>Silla de Auto Negro y Azul</b>
+                <strike>S/ 699.00</strike>
+                <span class="precio-oferta">S/ 489.30</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- LACTANCIA -->
+    <section id="lactancia" class="seccion-catalogo">
+
+        <h3>🍼 Lactancia</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia.jpg" alt="Cojín de Lactancia Estampado">
+                <small>BABYSHOP</small>
+                <b>Cojín de Lactancia Estampado</b>
+                <span class="precio-normal">S/ 89.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia2.webp" alt="Cojín de Lactancia Ballena">
+                <small>BABYSHOP</small>
+                <b>Cojín de Lactancia Ballena</b>
+                <span class="precio-normal">S/ 99.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia3.webp" alt="Cojín de Lactancia con Respaldo">
+                <small>BABYSHOP</small>
+                <b>Cojín de Lactancia con Respaldo</b>
+                <strike>S/ 129.90</strike>
+                <span class="precio-oferta">S/ 103.92</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactancia4.webp" alt="Cojín de Lactancia Animalitos">
+                <small>BABYSHOP</small>
+                <b>Cojín de Lactancia Animalitos</b>
+                <span class="precio-normal">S/ 79.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/COJIN/CojinLactanciaBlanco.webp" alt="Cojín de Lactancia Blanco">
+                <small>BABYSHOP</small>
+                <b>Cojín de Lactancia Blanco</b>
+                <span class="precio-normal">S/ 69.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/EXTRACTOR/ExtractorElectrico.webp" alt="Extractor de Leche Eléctrico">
+                <small>BABYSHOP</small>
+                <b>Extractor de Leche Eléctrico</b>
+                <span class="precio-normal">S/ 249.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/EXTRACTOR/ExtractorElectrico1.webp" alt="Extractor Eléctrico Doble">
+                <small>BABYSHOP</small>
+                <b>Extractor Eléctrico Doble</b>
+                <strike>S/ 459.00</strike>
+                <span class="precio-oferta">S/ 413.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/EXTRACTOR/ExtractorElectricoManosLibres.webp" alt="Extractor Manos Libres">
+                <small>MOMCOZY</small>
+                <b>Extractor Manos Libres</b>
+                <span class="precio-normal">S/ 599.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/EXTRACTOR/ExtractorManual.webp" alt="Extractor de Leche Manual">
+                <small>BABYSHOP</small>
+                <b>Extractor de Leche Manual</b>
+                <span class="precio-normal">S/ 89.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- DORMITORIO -->
+    <section id="dormitorio" class="seccion-catalogo">
+
+        <h3>🛏️ Dormitorio</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/ColchonCunaViscoelastic.webp" alt="Colchón de Cuna Viscoelástico">
+                <small>BABYSHOP</small>
+                <b>Colchón de Cuna Viscoelástico</b>
+                <span class="precio-normal">S/ 299.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CorralIllusionJoie.webp" alt="Corral Illusion">
+                <small>JOIE</small>
+                <b>Corral Illusion</b>
+                <strike>S/ 549.00</strike>
+                <span class="precio-oferta">S/ 439.20</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaColechaCorral.webp" alt="Cuna Colecho Corral">
+                <small>BABYSHOP</small>
+                <b>Cuna Colecho Corral</b>
+                <span class="precio-normal">S/ 399.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaColechaMagic.webp" alt="Cuna Colecho Magic">
+                <small>BABYSHOP</small>
+                <b>Cuna Colecho Magic</b>
+                <strike>S/ 699.00</strike>
+                <span class="precio-oferta">S/ 629.10</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaConvertible.webp" alt="Cuna Convertible Blanca">
+                <small>BABYSHOP</small>
+                <b>Cuna Convertible Blanca</b>
+                <span class="precio-normal">S/ 1,199.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaCorralBlanco.webp" alt="Cuna Corral Gris">
+                <small>BABYSHOP</small>
+                <b>Cuna Corral Gris</b>
+                <span class="precio-normal">S/ 349.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaCorralCircusAzul.webp" alt="Cuna Corral Circus Azul">
+                <small>BABYSHOP</small>
+                <b>Cuna Corral Circus Azul</b>
+                <span class="precio-normal">S/ 379.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/CunaCorralRosado.webp" alt="Cuna Corral con Mosquitero">
+                <small>BABYSHOP</small>
+                <b>Cuna Corral con Mosquitero</b>
+                <strike>S/ 349.00</strike>
+                <span class="precio-oferta">S/ 279.20</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/LACTANCIA/DORMITORIO/MecedoraOttoma.webp" alt="Mecedora con Otomana">
+                <small>BABYSHOP</small>
+                <b>Mecedora con Otomana</b>
+                <span class="precio-normal">S/ 1,299.00</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- HIGIENE Y SALUD -->
+    <section id="higiene" class="seccion-catalogo">
+
+        <h3>🧴 Higiene y salud</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesM.jpg" alt="Pañales Natural Care M x60">
+                <small>HUGGIES</small>
+                <b>Pañales Natural Care M x60</b>
+                <span class="precio-normal">S/ 59.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesG.jpg" alt="Pañales Dermacare G x48">
+                <small>HUGGIES</small>
+                <b>Pañales Dermacare G x48</b>
+                <span class="precio-normal">S/ 64.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesXG.jpg" alt="Pañales Dermacare XG x38">
+                <small>HUGGIES</small>
+                <b>Pañales Dermacare XG x38</b>
+                <span class="precio-normal">S/ 64.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-10% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesXXG.jpg" alt="Pañales Soft Comfort XXG x74">
+                <small>HUGGIES</small>
+                <b>Pañales Soft Comfort XXG x74</b>
+                <strike>S/ 89.90</strike>
+                <span class="precio-oferta">S/ 80.91</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/PANALES/PanalesHuggiesXXXG.jpg" alt="Pañales Soft Comfort XXXG">
+                <small>HUGGIES</small>
+                <b>Pañales Soft Comfort XXXG</b>
+                <span class="precio-normal">S/ 89.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasHuggies.webp" alt="Toallitas Húmedas x80">
+                <small>HUGGIES</small>
+                <b>Toallitas Húmedas x80</b>
+                <span class="precio-normal">S/ 12.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasNinet.webp" alt="Toallitas Húmedas x240">
+                <small>NINET</small>
+                <b>Toallitas Húmedas x240</b>
+                <strike>S/ 29.90</strike>
+                <span class="precio-oferta">S/ 23.92</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasBarbie.webp" alt="Toallitas Húmedas Barbie x25">
+                <small>BARBIE</small>
+                <b>Toallitas Húmedas Barbie x25</b>
+                <span class="precio-normal">S/ 6.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasBobEsponja.webp" alt="Toallitas Húmedas Bob Esponja x25">
+                <small>BOB ESPONJA</small>
+                <b>Toallitas Húmedas Bob Esponja x25</b>
+                <span class="precio-normal">S/ 6.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasStitch.webp" alt="Toallitas Húmedas Stitch x25">
+                <small>STITCH</small>
+                <b>Toallitas Húmedas Stitch x25</b>
+                <span class="precio-normal">S/ 6.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/HIGIENE%20Y%20SALUD/TOALLITAS/ToallitasHumedasStitch1.webp" alt="Toallitas Húmedas Stitch Pack x2">
+                <small>STITCH</small>
+                <b>Toallitas Húmedas Stitch Pack x2</b>
+                <span class="precio-normal">S/ 12.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+    <!-- JUGUETERÍA -->
+    <section id="jugueteria" class="seccion-catalogo">
+
+        <h3>🧸 Juguetería</h3>
+
+        <div class="grid-productos">
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteArcoMusical.webp" alt="Arco Musical para Coche">
+                <small>BABYSHOP</small>
+                <b>Arco Musical para Coche</b>
+                <span class="precio-normal">S/ 79.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusical.webp" alt="Gimnasio Musical con Piano">
+                <small>BABYSHOP</small>
+                <b>Gimnasio Musical con Piano</b>
+                <span class="precio-normal">S/ 159.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <span class="etiqueta">-20% dcto</span>
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusical1.webp" alt="Gimnasio Musical 5 en 1">
+                <small>BABYSHOP</small>
+                <b>Gimnasio Musical 5 en 1</b>
+                <strike>S/ 199.90</strike>
+                <span class="precio-oferta">S/ 159.92</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusicalLuces.webp" alt="Gimnasio Musical con Luces">
+                <small>BABYSHOP</small>
+                <b>Gimnasio Musical con Luces</b>
+                <span class="precio-normal">S/ 179.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusicalRosado.webp" alt="Gimnasio Musical Rosado">
+                <small>BABYSHOP</small>
+                <b>Gimnasio Musical Rosado</b>
+                <span class="precio-normal">S/ 169.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+            <div class="producto">
+                <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteSonajero.webp" alt="Sonajero Colgante">
+                <small>BABYSHOP</small>
+                <b>Sonajero Colgante</b>
+                <span class="precio-normal">S/ 49.90</span>
+                <form action="carrito.html" class="form-agregar">
+                    <button type="submit" class="btn-agregar">AGREGAR AL CARRITO</button>
+                </form>
+            </div>
+
+        </div>
+
+        <a href="#" class="volver-arriba">↑ Volver arriba</a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/productos.js"></script>
+
+</body>
+</html>

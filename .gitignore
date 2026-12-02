@@ -1,0 +1,26 @@
+# NetBeans (configuración local)
+nbproject/private/
+nbproject/*.local
+build/
+dist/
+nbbuild/
+nbdist/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Dependencias
+node_modules/

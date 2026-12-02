@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de caja de uso interno de BabyShop.">
+    <meta name="keywords" content="punto de venta, caja, BabyShop">
+    <meta name="author" content="BabyShop">
+    <title>Caja - Punto de venta | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/caja.css">
+</head>
+
+<body>
+
+<!-- Cabecera de caja -->
+<header class="caja-cabecera">
+    <div class="caja-marca">
+        <img src="../IMG/LOGO/favicon.svg" alt="">
+        <div>
+            <b>BabyShop</b>
+            <span>Punto de venta</span>
+        </div>
+    </div>
+
+    <div class="caja-estado">
+        <span id="caja-cajero">Caja cerrada</span>
+        <span id="caja-reloj">--:--</span>
+    </div>
+
+    <nav class="caja-acciones" id="caja-acciones">
+        <button type="button" id="btn-pantalla">&#x26F6; Pantalla completa</button>
+        <button type="button" id="btn-vista">📦 Inventario</button>
+        <button type="button" id="btn-cierre">Cierre de caja</button>
+        <a href="index.html">Ir a la tienda</a>
+    </nav>
+</header>
+<!-- /Cabecera de caja -->
+
+<!-- Main -->
+<main class="caja">
+
+    <!-- APERTURA DE CAJA -->
+    <section class="apertura" id="apertura">
+        <h1>Apertura de caja</h1>
+        <p>Ingresa tus datos para empezar a registrar ventas.</p>
+        <form id="form-apertura">
+            <label for="cajero">Nombre del cajero</label>
+            <input type="text" id="cajero" maxlength="40" autocomplete="name">
+            <label for="monto-inicial">Monto inicial en efectivo (S/)</label>
+            <input type="number" id="monto-inicial" min="0" step="0.10" value="100.00">
+            <button type="submit">Abrir caja</button>
+        </form>
+    </section>
+
+    <!-- GRID: PUNTO DE VENTA -->
+    <div class="pos" id="pos" hidden>
+
+        <!-- PRODUCTOS -->
+        <section class="panel panel-productos">
+            <div class="panel-titulo">
+                <h2>Productos</h2>
+                <select id="orden-productos" aria-label="Ordenar productos">
+                    <option value="codigo">Ordenar por código</option>
+                    <option value="nombre">Ordenar por nombre</option>
+                    <option value="precio">Ordenar por precio</option>
+                </select>
+            </div>
+            <input type="search" id="buscar-producto" class="buscador" placeholder="Buscar por código o nombre (Enter agrega el primero)">
+            <div class="tabla-scroll">
+                <table class="tabla-pos">
+                    <thead>
+                        <tr><th>Código</th><th>Producto</th><th>Precio</th><th>Stock</th><th></th></tr>
+                    </thead>
+                    <tbody id="lista-productos"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- VENTA ACTUAL -->
+        <section class="panel panel-venta">
+            <div class="panel-titulo">
+                <h2>Venta actual</h2>
+                <span class="ticket-numero">Ticket <b id="numero-ticket">-</b></span>
+            </div>
+
+            <div class="tabla-scroll">
+                <table class="tabla-pos">
+                    <thead>
+                        <tr><th>Producto</th><th>Cant.</th><th>P. unit.</th><th>Importe</th><th></th></tr>
+                    </thead>
+                    <tbody id="detalle-venta"></tbody>
+                </table>
+            </div>
+
+            <div class="totales">
+                <label for="descuento">Descuento (%)</label>
+                <input type="number" id="descuento" min="0" max="50" value="0">
+
+                <span>Op. gravada</span><b id="op-gravada">S/ 0.00</b>
+                <span>IGV (18%)</span><b id="igv">S/ 0.00</b>
+                <span>Descuento</span><b id="monto-descuento">S/ 0.00</b>
+                <span class="total">TOTAL</span><b class="total" id="total">S/ 0.00</b>
+            </div>
+
+            <div class="pago">
+                <label for="forma-pago">Forma de pago</label>
+                <select id="forma-pago">
+                    <option value="efectivo">Efectivo</option>
+                    <option value="yape">Yape</option>
+                    <option value="plin">Plin</option>
+                    <option value="tarjeta">Tarjeta</option>
+                </select>
+
+                <div class="efectivo" id="bloque-efectivo">
+                    <label for="recibido">Recibido (S/)</label>
+                    <input type="number" id="recibido" min="0" step="0.10">
+                    <span>Vuelto: <b id="vuelto">S/ 0.00</b></span>
+                </div>
+            </div>
+
+            <div class="botones-venta">
+                <button type="button" class="btn-cancelar" id="btn-cancelar">Cancelar</button>
+                <button type="button" class="btn-cobrar" id="btn-cobrar">Cobrar</button>
+            </div>
+        </section>
+
+        <!-- VENTAS DEL DÍA -->
+        <section class="panel panel-historial">
+            <div class="panel-titulo">
+                <h2>Ventas del día</h2>
+                <button type="button" class="btn-exportar" id="btn-exportar">Exportar a Excel (CSV)</button>
+            </div>
+            <div class="resumen-dia" id="resumen-dia"></div>
+            <div class="tabla-scroll">
+                <table class="tabla-pos">
+                    <thead>
+                        <tr><th>Ticket</th><th>Hora</th><th>Productos</th><th>Pago</th><th>Total</th></tr>
+                    </thead>
+                    <tbody id="historial"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- INVENTARIO -->
+    <section class="panel panel-inventario" id="inventario" hidden>
+
+        <div class="panel-titulo">
+            <h2>Inventario de productos</h2>
+            <span class="resumen-inventario" id="resumen-inventario"></span>
+        </div>
+
+        <!-- FORMULARIO DE PRODUCTO -->
+        <form class="form-inventario" id="form-inventario" novalidate>
+            <div class="campo-inv">
+                <label for="inv-codigo">Código</label>
+                <input type="text" id="inv-codigo" readonly>
+            </div>
+            <div class="campo-inv ancho-inv">
+                <label for="inv-nombre">Nombre del producto *</label>
+                <input type="text" id="inv-nombre" maxlength="60">
+            </div>
+            <div class="campo-inv">
+                <label for="inv-marca">Marca *</label>
+                <input type="text" id="inv-marca" maxlength="30">
+            </div>
+            <div class="campo-inv">
+                <label for="inv-categoria">Categoría</label>
+                <select id="inv-categoria">
+                    <option value="coches">Coches</option>
+                    <option value="travel">Coches con asiento</option>
+                    <option value="sillas">Sillas de auto</option>
+                    <option value="lactancia">Lactancia</option>
+                    <option value="dormitorio">Dormitorio</option>
+                    <option value="higiene">Higiene y salud</option>
+                    <option value="jugueteria">Juguetería</option>
+                </select>
+            </div>
+            <div class="campo-inv">
+                <label for="inv-precio">Precio de venta (S/) *</label>
+                <input type="number" id="inv-precio" min="0.10" step="0.10">
+            </div>
+            <div class="campo-inv">
+                <label for="inv-antes">Precio antes (S/)</label>
+                <input type="number" id="inv-antes" min="0" step="0.10">
+            </div>
+            <div class="campo-inv">
+                <label for="inv-stock">Stock *</label>
+                <input type="number" id="inv-stock" min="0" step="1">
+            </div>
+            <div class="acciones-inv">
+                <button type="submit" class="btn-guardar-inv" id="btn-guardar-inv">Agregar producto</button>
+                <button type="button" class="btn-limpiar-inv" id="btn-limpiar-inv">Limpiar</button>
+            </div>
+        </form>
+
+        <input type="search" id="buscar-inventario" class="buscador" placeholder="Buscar en el inventario por código, nombre o marca">
+
+        <div class="tabla-scroll">
+            <table class="tabla-pos">
+                <thead>
+                    <tr><th>Código</th><th>Producto</th><th>Marca</th><th>Precio</th><th>Stock</th><th></th></tr>
+                </thead>
+                <tbody id="lista-inventario"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+</main>
+<!-- /Main -->
+
+<footer class="caja-pie">
+    <p>&copy; 2026 BabyShop · Sistema de caja de uso interno · Los tickets no son comprobantes de pago electrónicos</p>
+</footer>
+
+<script src="../JS/caja.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1092 @@
+/* =====================================================================
+   CAJA.CSS - BabyShop
+   ===================================================================== */
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-800.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+.fuente-cargada,
+.fuente-cargada * {
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+/* los emojis conservan su fuente original */
+.fuente-cargada .navbar-toggler {
+    font-family: 'Segoe UI Symbol', 'Segoe UI', sans-serif;
+}
+
+
+* {
+    box-sizing: border-box;
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #eef3f6;
+    color: #2c3e50;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* pagina en pantalla completa */
+
+:-webkit-full-screen body {
+    background-color: #e3ebf0;
+}
+
+:fullscreen body {
+    background-color: #e3ebf0;
+}
+
+:fullscreen .caja-pie {
+    display: none;
+}
+
+/* ---------- FLEXBOX: cabecera ---------- */
+
+.caja-cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 20px;
+    background-color: #2c3e50;
+    color: white;
+}
+
+.caja-marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.caja-marca img {
+    width: 38px;
+    height: 38px;
+}
+
+.caja-marca b {
+    display: block;
+    font-size: 18px;
+}
+
+.caja-marca span {
+    font-size: 13px;
+    color: #a9c7d4;
+}
+
+.caja-estado {
+    display: flex;
+    gap: 18px;
+    font-weight: bold;
+}
+
+.caja-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.caja-acciones button,
+.caja-acciones a {
+    border: 1px solid #5c8297;
+    background-color: transparent;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.caja-acciones button:hover,
+.caja-acciones a:hover {
+    background-color: #17a2b8;
+}
+
+.caja-acciones button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.caja {
+    flex: 1;
+    padding: 18px;
+}
+
+/* apertura */
+
+.apertura {
+    max-width: 420px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(44, 62, 80, 0.12);
+}
+
+.apertura[hidden],
+.pos[hidden],
+.efectivo[hidden] {
+    display: none;
+}
+
+.apertura h1 {
+    margin-top: 0;
+}
+
+#form-apertura {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#form-apertura label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#form-apertura input {
+    padding: 11px;
+    border: 1px solid #c9dbe3;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#form-apertura button {
+    margin-top: 10px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #17a2b8;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ---------- GRID: punto de venta ---------- */
+
+.pos {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-areas:
+        "productos venta"
+        "historial historial";
+    gap: 18px;
+}
+
+.panel {
+    background-color: white;
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(44, 62, 80, 0.06);
+    min-width: 0;
+}
+
+.panel-productos { grid-area: productos; }
+.panel-venta { grid-area: venta; }
+.panel-historial { grid-area: historial; }
+
+.panel-titulo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.panel-titulo h2 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.panel-titulo select {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #c9dbe3;
+}
+
+.buscador {
+    width: 100%;
+    padding: 11px;
+    border: 2px solid #17a2b8;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.tabla-scroll {
+    max-height: 360px;
+    overflow: auto;
+}
+
+.tabla-pos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabla-pos th {
+    position: sticky;
+    top: 0;
+    background-color: aliceblue;
+    text-align: left;
+    padding: 8px;
+}
+
+.tabla-pos td {
+    padding: 7px 8px;
+    border-bottom: 1px solid #eef3f6;
+}
+
+.tabla-pos tbody tr:hover {
+    background-color: #f7fbfd;
+}
+
+.tabla-pos .vacio {
+    text-align: center;
+    color: gray;
+    padding: 20px;
+}
+
+.sin-stock {
+    color: #e8505b;
+    font-weight: bold;
+}
+
+.poco-stock {
+    color: #d68910;
+    font-weight: bold;
+}
+
+.btn-mas {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: #17a2b8;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-mas:disabled {
+    background-color: #c8d3da;
+    cursor: not-allowed;
+}
+
+.cantidad-pos {
+    white-space: nowrap;
+}
+
+.cantidad-pos button {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #c9dbe3;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-quitar {
+    border: none;
+    background: none;
+    color: #e8505b;
+    cursor: pointer;
+}
+
+.ticket-numero {
+    color: #5c8297;
+}
+
+/* ---------- GRID: totales ---------- */
+
+.totales {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 15px;
+    align-items: center;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 2px dashed #d6e9f5;
+}
+
+.totales input {
+    width: 80px;
+    padding: 6px;
+    border: 1px solid #c9dbe3;
+    border-radius: 6px;
+    text-align: right;
+}
+
+.totales b {
+    text-align: right;
+}
+
+.totales .total {
+    font-size: 22px;
+    color: #e8505b;
+    font-weight: 800;
+}
+
+.pago {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 12px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+.pago select,
+.pago input {
+    padding: 8px;
+    border: 1px solid #c9dbe3;
+    border-radius: 6px;
+}
+
+.efectivo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.efectivo input {
+    width: 100px;
+}
+
+.falta {
+    color: #e8505b;
+}
+
+.botones-venta {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-cancelar,
+.btn-cobrar {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-cancelar {
+    flex: 1;
+    background-color: #eef3f6;
+    color: #2c3e50;
+}
+
+.btn-cobrar {
+    flex: 2;
+    background-color: #1e8449;
+    color: white;
+}
+
+.btn-cobrar:hover,
+.btn-cancelar:hover {
+    transform: translateY(-2px);
+}
+
+.btn-exportar {
+    border: none;
+    background-color: #1e8449;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ---------- FLEXBOX: resumen del dia ---------- */
+
+.resumen-dia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.resumen-dia div {
+    flex: 1 1 150px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.resumen-dia span {
+    display: block;
+    font-size: 13px;
+    color: #5c8297;
+}
+
+.resumen-dia b {
+    font-size: 20px;
+}
+
+/* ticket */
+
+.ticket {
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.ticket * {
+    font-family: 'Courier New', monospace;
+}
+
+.ticket table,
+.tabla-cierre {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.ticket td,
+.tabla-cierre td {
+    padding: 3px 0;
+}
+
+.ticket td:last-child,
+.tabla-cierre td:last-child {
+    text-align: right;
+}
+
+.ticket-centro {
+    text-align: center;
+}
+
+.ticket .linea td {
+    border-top: 1px dashed #999;
+    padding-top: 6px;
+}
+
+.ticket-total td {
+    font-weight: bold;
+    font-size: 16px;
+    border-top: 1px solid #2c3e50;
+}
+
+.caja-pie {
+    text-align: center;
+    font-size: 13px;
+    color: #5c8297;
+    padding: 5px 15px;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+@media screen and (max-width: 900px) {
+    .pos {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "venta"
+            "productos"
+            "historial";
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .caja-cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .caja {
+        padding: 10px;
+    }
+
+    .tabla-pos {
+        font-size: 13px;
+    }
+}
+
+@media print {
+    body > *:not(.ventana-fondo) {
+        display: none;
+    }
+
+    .ventana-fondo {
+        position: static;
+        background: none;
+    }
+
+    .ventana-pie,
+    .ventana-cerrar,
+    .ventana-cabecera {
+        display: none;
+    }
+}
+
+/* =====================================================
+   INVENTARIO DE PRODUCTOS
+   ===================================================== */
+
+.panel-inventario[hidden] {
+    display: none;
+}
+
+.resumen-inventario {
+    color: #5c8297;
+    font-size: 14px;
+}
+
+/* ---------- GRID: formulario del inventario ---------- */
+
+.form-inventario {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px 14px;
+    padding: 14px;
+    margin-bottom: 14px;
+    background-color: aliceblue;
+    border-radius: 12px;
+}
+
+.campo-inv {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ancho-inv {
+    grid-column: span 3;
+}
+
+.campo-inv label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.campo-inv input,
+.campo-inv select {
+    padding: 9px;
+    border: 1px solid #c9dbe3;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.campo-inv input[readonly] {
+    background-color: #eef3f6;
+    color: #5c8297;
+    font-weight: bold;
+}
+
+.acciones-inv {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.btn-guardar-inv,
+.btn-limpiar-inv {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-guardar-inv {
+    background-color: #1e8449;
+    color: white;
+}
+
+.btn-limpiar-inv {
+    background-color: white;
+    color: #2c3e50;
+    border: 1px solid #c9dbe3;
+}
+
+.acciones-fila {
+    white-space: nowrap;
+}
+
+.btn-editar,
+.btn-eliminar {
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    margin-right: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-editar {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-eliminar {
+    background-color: #fdecee;
+    color: #c0392b;
+}
+
+@media screen and (max-width: 900px) {
+    .form-inventario {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ancho-inv {
+        grid-column: span 2;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .form-inventario {
+        grid-template-columns: 1fr;
+    }
+
+    .ancho-inv {
+        grid-column: auto;
+    }
+}
+
+/* =====================================================
+   BOTÓN FLOTANTE "VOLVER ARRIBA"
+   ===================================================== */
+
+.boton-arriba {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 150;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background-color: #17a2b8;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s, background-color 0.3s;
+}
+
+.boton-arriba.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.boton-arriba:hover {
+    background-color: #5c8297;
+}
+
+/* =====================================================
+   VENTANA FLOTANTE
+   ===================================================== */
+
+.sin-scroll {
+    overflow: hidden;
+}
+
+.ventana-fondo {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background-color: rgba(44, 62, 80, 0.55);
+    animation: aparecer 0.25s ease;
+}
+
+.ventana {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    animation: subir 0.3s ease;
+}
+
+.ventana-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 18px;
+    background-color: #17a2b8;
+    color: white;
+    border-radius: 14px 14px 0 0;
+    position: sticky;
+    top: 0;
+}
+
+.ventana-cabecera h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.ventana-cerrar {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.ventana-cerrar:hover {
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+.ventana-cuerpo {
+    padding: 16px 20px;
+    color: #2c3e50;
+    line-height: 1.5;
+}
+
+.ventana-pie {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 20px 18px 20px;
+}
+
+.btn-ventana {
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #5c8297;
+}
+
+.btn-ventana.principal {
+    background-color: #5c8297;
+    color: white;
+}
+
+.btn-ventana.principal:hover {
+    background-color: #4a6b7d;
+}
+
+.btn-ventana.secundario {
+    background-color: white;
+    color: #5c8297;
+}
+
+/* producto dentro de la ventana "Agregado al carrito" */
+.ventana-producto {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+.ventana-producto img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.ventana-producto small,
+.ventana-producto b,
+.ventana-producto span {
+    display: block;
+}
+
+.ventana-producto small {
+    color: gray;
+}
+
+.ventana-producto span {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.ventana-imagen {
+    display: block;
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    background-color: aliceblue;
+    border-radius: 10px;
+}
+
+.cupon-grande {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #17a2b8;
+    border: 2px dashed #17a2b8;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* =====================================================
+   AVISO FLOTANTE
+   ===================================================== */
+
+.aviso {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    z-index: 400;
+    max-width: 90%;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translate(-50%, 20px);
+    transition: opacity 0.35s, transform 0.35s;
+}
+
+.aviso.visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* =====================================================
+   CARRITO
+   ===================================================== */
+
+.control-cantidad {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-cantidad,
+.btn-quitar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid #5c8297;
+    background-color: white;
+    color: #5c8297;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-cantidad:hover {
+    background-color: #5c8297;
+    color: white;
+}
+
+.btn-quitar {
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+
+.btn-quitar:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.carrito-vacio {
+    padding: 40px 10px !important;
+    font-size: 18px;
+    color: #5c8297;
+}
+
+.carrito-vacio a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #17a2b8;
+    font-weight: bold;
+}
+
+#fila-cupon {
+    display: none;
+}
+
+.cupon-box {
+    margin: 12px 0;
+    text-align: left;
+}
+
+.cupon-box label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.cupon-fila {
+    display: flex;
+    gap: 6px;
+}
+
+.cupon-fila input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid #b9d7ea;
+    border-radius: 6px;
+    text-transform: uppercase;
+}
+
+.cupon-fila button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #17a2b8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mensaje-cupon {
+    display: block;
+    color: #27ae60;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.btn-link {
+    border: none;
+    background: none;
+    color: #5c8297;
+    font-size: 12px;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 2px 0;
+}
+
+.btn-vaciar {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    background: none;
+    color: #e74c3c;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-vaciar:hover {
+    text-decoration: underline;
+}
+
+.confirmacion.visible {
+    display: block;
+    animation: subir 0.4s ease;
+}
+
+/* =====================================================
+   ANIMACIONES USADAS POR LOS COMPONENTES
+   ===================================================== */
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes subir {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================================================
+   TRANSFORMACIONES EN BOTONES
+   ===================================================== */
+
+.caja-acciones button,
+.boton-arriba,
+.ventana-cerrar,
+.btn-ventana.principal,
+.btn-cantidad,
+.btn-quitar,
+.btn-vaciar {
+    transition: all 0.25s ease;
+}
+
+.caja-acciones button:hover,
+.btn-ventana.principal:hover,
+.btn-vaciar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(44, 62, 80, 0.18);
+}
+
+.caja-acciones button:active,
+.btn-ventana.principal:active,
+.btn-vaciar:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}
+
+.ventana-cerrar:hover,
+.btn-cantidad:hover,
+.btn-quitar:hover {
+    transform: scale(1.15);
+}
+
+.boton-arriba.visible:hover {
+    transform: translateY(-4px);
+}
+
+.caja-acciones button:disabled:hover,
+.boton-arriba:disabled:hover,
+.ventana-cerrar:disabled:hover,
+.btn-ventana.principal:disabled:hover,
+.btn-cantidad:disabled:hover,
+.btn-quitar:disabled:hover,
+.btn-vaciar:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}

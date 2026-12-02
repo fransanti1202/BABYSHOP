@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Costos y tiempos de envío en Arequipa, recojo en tienda, cambios, devoluciones y garantías de BabyShop.">
+    <meta name="keywords" content="envíos Arequipa, delivery, devoluciones, cambios, garantía, BabyShop">
+    <meta name="author" content="BabyShop">
+    <title>Envíos, cambios y devoluciones | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/envios.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<!-- Main -->
+<main class="envios">
+
+    <h1 class="titulo-pagina">🚚 Envíos, cambios y devoluciones</h1>
+    <p class="subtitulo-pagina">Todo lo que necesitas saber para recibir tu pedido sin preocupaciones</p>
+
+    <!-- FLEXBOX: RESUMEN -->
+    <div class="resumen-envios">
+        <div class="tarjeta-envio">
+            <img src="../IMG/ICONOS/envio.svg" alt="">
+            <h3>Envío gratis</h3>
+            <p>En compras desde S/250 dentro de Jacobo Hunter.</p>
+        </div>
+        <div class="tarjeta-envio">
+            <img src="../IMG/ICONOS/atencion.svg" alt="">
+            <h3>Entrega rápida</h3>
+            <p>De 24 a 72 horas hábiles en Arequipa.</p>
+        </div>
+        <div class="tarjeta-envio">
+            <img src="../IMG/ICONOS/devolucion.svg" alt="">
+            <h3>Cambios en 7 días</h3>
+            <p>Si el producto está sin usar y con su empaque original.</p>
+        </div>
+        <div class="tarjeta-envio">
+            <img src="../IMG/ICONOS/pago-seguro.svg" alt="">
+            <h3>Compra segura</h3>
+            <p>Yape, Plin, tarjetas y pago contra entrega.</p>
+        </div>
+    </div>
+
+    <!-- GRID: CALCULADORA Y TARIFAS -->
+    <div class="grid-envios">
+
+        <!-- CALCULADORA DE ENVÍO -->
+        <section class="calculadora-envio">
+            <h2>Calcula tu envío</h2>
+            <form id="form-envio">
+                <label for="distrito">Distrito de entrega</label>
+                <select id="distrito">
+                    <option value="hunter">Jacobo Hunter</option>
+                    <option value="cercado">Arequipa (Cercado)</option>
+                    <option value="cayma">Cayma</option>
+                    <option value="yanahuara">Yanahuara</option>
+                    <option value="paucarpata">Paucarpata</option>
+                    <option value="cerro">Cerro Colorado</option>
+                    <option value="sachaca">Sachaca</option>
+                    <option value="otro">Otro distrito de Arequipa</option>
+                    <option value="provincia">Otra provincia</option>
+                </select>
+
+                <label for="monto">Monto de tu compra (S/)</label>
+                <input type="number" id="monto" min="1" step="0.01" placeholder="Ej: 180.00">
+
+                <label class="check"><input type="checkbox" id="tienda"> Prefiero recoger en tienda</label>
+
+                <button type="submit">Calcular</button>
+            </form>
+            <div class="resultado-envio" id="resultado-envio" aria-live="polite"></div>
+        </section>
+
+        <!-- TARIFAS -->
+        <section class="tarifas">
+            <h2>Tarifas y tiempos</h2>
+            <table class="tabla-tarifas">
+                <thead>
+                    <tr>
+                        <th>Zona</th>
+                        <th>Costo</th>
+                        <th>Entrega</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jacobo Hunter</td>
+                        <td>S/ 10.00<br><small>Gratis desde S/250</small></td>
+                        <td>24 horas</td>
+                    </tr>
+                    <tr>
+                        <td>Cercado, Cayma, Yanahuara, Sachaca</td>
+                        <td>S/ 15.00</td>
+                        <td>24 a 48 horas</td>
+                    </tr>
+                    <tr>
+                        <td>Paucarpata y Cerro Colorado</td>
+                        <td>S/ 18.00</td>
+                        <td>48 horas</td>
+                    </tr>
+                    <tr>
+                        <td>Otros distritos de Arequipa</td>
+                        <td>S/ 25.00</td>
+                        <td>48 a 72 horas</td>
+                    </tr>
+                    <tr>
+                        <td>Otras provincias</td>
+                        <td>Según agencia</td>
+                        <td>3 a 7 días</td>
+                    </tr>
+                    <tr>
+                        <td>Recojo en tienda</td>
+                        <td>Gratis</td>
+                        <td>El mismo día</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="nota-tarifa">Clientes registrados: envío gratis desde S/150 en Arequipa.</p>
+        </section>
+
+    </div>
+
+    <!-- POLÍTICAS -->
+    <section class="politicas">
+
+        <h2>Cambios y devoluciones</h2>
+
+        <details open>
+            <summary>¿En qué casos puedo cambiar un producto?</summary>
+            <p>Puedes solicitar un cambio dentro de los <b>7 días calendario</b> siguientes a la entrega, siempre que el producto esté sin uso, con etiquetas y en su empaque original. Por higiene, los productos de lactancia abiertos, pañales y toallitas abiertas no tienen cambio.</p>
+        </details>
+
+        <details>
+            <summary>¿Qué hago si mi producto llegó dañado o con fallas?</summary>
+            <p>Escríbenos dentro de las <b>48 horas</b> de recibido, con fotos del producto y del empaque. Lo cambiamos sin costo o te devolvemos el dinero si no tenemos stock.</p>
+        </details>
+
+        <details>
+            <summary>¿Cómo se devuelve mi dinero?</summary>
+            <p>Por el mismo medio de pago que usaste: Yape o Plin en 24 horas, y en tarjeta según los plazos de tu banco (de 7 a 15 días hábiles).</p>
+        </details>
+
+        <details>
+            <summary>¿Los productos tienen garantía?</summary>
+            <p>Coches, sillas de auto y mobiliario tienen <b>12 meses</b> de garantía por defectos de fábrica. Juguetes y accesorios de lactancia, <b>6 meses</b>. Guarda tu comprobante de compra.</p>
+        </details>
+
+        <p class="ayuda-envios">¿Tienes otra consulta? <a href="contacto.html">Escríbenos</a> o revisa las <a href="preguntas.html">preguntas frecuentes</a>.</p>
+
+    </section>
+
+</main>
+<!-- /Main -->
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/envios.js"></script>
+
+</body>
+</html>

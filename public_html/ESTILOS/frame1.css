@@ -1,0 +1,147 @@
+/* =====================================================================
+   FRAME1.CSS - BabyShop
+   ===================================================================== */
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-400.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-700.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('../FUENTES/nunito-800.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    color: #2c3e50;
+}
+
+/* =====================================================
+   ENCABEZADO
+   ===================================================== */
+
+.encabezado-frame {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 20px;
+    padding: 10px 25px;
+    border-bottom: 3px solid mediumturquoise;
+    min-height: 100%;
+}
+
+.marca-frame {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: #5c8297;
+    font-weight: 700;
+}
+
+.marca-frame img {
+    height: 80px;
+    max-width: 45vw;
+    object-fit: contain;
+}
+
+/* =====================================================
+   MENÚ
+   ===================================================== */
+
+.menu-frame {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.menu-frame a {
+    padding: 8px 16px;
+    background-color: white;
+    color: #17a2b8;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    border: 1px solid #a1c4fd;
+    border-radius: 20px;
+}
+
+.menu-frame a:hover {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.carrito-frame b {
+    display: inline-block;
+    min-width: 20px;
+    padding: 0 6px;
+    margin-left: 4px;
+    border-radius: 10px;
+    background-color: #c8d3da;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+}
+
+.carrito-frame b.con-productos {
+    background-color: #e8505b;
+}
+
+/* =====================================================
+   MEDIA QUERIES
+   ===================================================== */
+
+@media screen and (max-width: 800px) {
+    .marca-frame span {
+        display: none;
+    }
+
+    .marca-frame img {
+        height: 55px;
+    }
+
+    .menu-frame a {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+/* =====================================================
+   TRANSFORMACIONES EN BOTONES
+   ===================================================== */
+
+.menu-frame a {
+    transition: all 0.25s ease;
+}
+
+.menu-frame a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(44, 62, 80, 0.18);
+}
+
+.menu-frame a:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: none;
+}

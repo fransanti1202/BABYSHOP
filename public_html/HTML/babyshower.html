@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arma tu lista de Baby Shower, registra los regalos recibidos y descubre qué te falta para la llegada de tu bebé.">
+    <meta name="keywords" content="baby shower, lista de regalos, lista de nacimiento, regalos para bebé">
+    <meta name="author" content="BabyShop">
+    <title>Lista de Baby Shower | BabyShop</title>
+    <link rel="icon" type="image/svg+xml" href="../IMG/LOGO/favicon.svg">
+    <link rel="stylesheet" href="../ESTILOS/babyshower.css">
+</head>
+
+<body>
+
+<div class="logo-principal">
+    <img src="../IMG/LOGO/LOGOBABYSHOP.png" alt="Logo BabyShop">
+
+    <!-- buscador -->
+    <form class="buscador-cabecera" action="productos.html" method="get" role="search">
+        <label for="buscar-cabecera" class="oculto-visual">Buscar productos</label>
+        <input type="search" id="buscar-cabecera" name="buscar" placeholder="¿Qué buscas para tu bebé?" maxlength="40">
+        <button type="submit" aria-label="Buscar">🔍 Buscar</button>
+    </form>
+</div>
+
+<!-- Header -->
+<nav id="header" class="navbar sticky-top">
+    <div class="container-nav">
+
+        <a class="navbar-brand" href="index.html">🍼 BabyShop</a>
+
+        <!-- boton hamburguesa -->
+        <a href="javascript:void(0);" class="navbar-toggler" id="icono-menu" role="button"
+           aria-label="Abrir menú" aria-expanded="false" onclick="alternarMenu()">&#9776;</a>
+
+        <div class="navbar-collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="productos.html">CATÁLOGO</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="productos.html">CATEGORÍAS &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="productos.html#coches">COCHES</a>
+                        <a class="dropdown-item" href="productos.html#sillas">SILLAS DE AUTO</a>
+                        <a class="dropdown-item" href="productos.html#lactancia">LACTANCIA</a>
+                        <a class="dropdown-item" href="productos.html#dormitorio">DORMITORIO</a>
+                        <a class="dropdown-item" href="productos.html#higiene">HIGIENE Y SALUD</a>
+                        <a class="dropdown-item" href="productos.html#jugueteria">JUGUETERÍA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ofertas.html">OFERTAS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="babyshower.html">BABY SHOWER</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="blog.html">BLOG</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="nosotros.html">BABYSHOP &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="nosotros.html">NOSOTROS</a>
+                        <a class="dropdown-item" href="herramientas.html">HERRAMIENTAS</a>
+                        <a class="dropdown-item" href="preguntas.html">PREGUNTAS FRECUENTES</a>
+                        <a class="dropdown-item" href="envios.html">ENVÍOS Y DEVOLUCIONES</a>
+                        <a class="dropdown-item" href="contacto.html">CONTACTO</a>
+                        <a class="dropdown-item" href="frames.html">MULTIMEDIA</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="perfil.html">👤 MI CUENTA &#9660;</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="login.html">INICIAR SESIÓN</a>
+                        <a class="dropdown-item" href="registro.html">REGISTRARME</a>
+                        <a class="dropdown-item" href="perfil.html">MI PERFIL</a>
+                        <a class="dropdown-item" href="perfil.html#pedidos">MIS PEDIDOS</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-carrito" href="carrito.html">🛒 CARRITO</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<!-- /Header -->
+
+<!-- Main -->
+<main class="baby-shower">
+
+    <!-- BANNER -->
+    <section class="banner-shower">
+        <div class="banner-texto">
+            <h1>🎀 Lista de Baby Shower</h1>
+            <p>Arma la lista de regalos de tu bebé, compártela con tu familia y revisa en un solo lugar qué ya te regalaron y qué te falta.</p>
+            <p class="codigo-lista">Código de tu lista: <b id="codigo-lista">-</b>
+                <button type="button" class="btn-copiar-codigo" id="btn-compartir">Compartir</button>
+            </p>
+        </div>
+        <img loading="lazy" src="../IMG/PRODUCTOS/JUGUETES/JugueteGimnasioMusical.webp" alt="Regalos para bebé">
+    </section>
+
+    <!-- PASOS -->
+    <ol class="pasos-shower">
+        <li><b>1</b> Arma tu lista de regalos</li>
+        <li><b>2</b> Anota lo que te van regalando</li>
+        <li><b>3</b> Compara y completa lo que falta</li>
+    </ol>
+
+    <!-- GRID: LAS DOS LISTAS -->
+    <div class="grid-listas">
+
+        <!-- LISTA DE LOS PAPAS -->
+        <section class="panel-lista">
+            <h2>📝 Mi lista de regalos</h2>
+            <form class="form-lista" id="form-deseos">
+                <label for="nuevo-deseo" class="oculto-visual">Producto para la lista</label>
+                <input type="text" id="nuevo-deseo" placeholder="Ej: Silla de auto" maxlength="40" list="sugerencias">
+                <button type="submit">Agregar</button>
+            </form>
+            <div class="acciones-lista">
+                <button type="button" id="btn-varios">➕ Agregar varios</button>
+                <button type="button" id="btn-sugerida">⭐ Usar lista sugerida</button>
+                <button type="button" class="peligro" id="btn-vaciar-deseos">Vaciar</button>
+            </div>
+            <ul class="lista-items" id="lista-deseos"></ul>
+        </section>
+
+        <!-- REGALOS RECIBIDOS -->
+        <section class="panel-lista">
+            <h2>🎁 Regalos recibidos</h2>
+            <form class="form-lista" id="form-regalos">
+                <label for="nuevo-regalo" class="oculto-visual">Regalo recibido</label>
+                <input type="text" id="nuevo-regalo" placeholder="Ej: Pañales" maxlength="40" list="sugerencias">
+                <button type="submit">Agregar</button>
+            </form>
+            <div class="acciones-lista">
+                <button type="button" class="peligro" id="btn-vaciar-regalos">Vaciar</button>
+            </div>
+            <ul class="lista-items" id="lista-regalos"></ul>
+        </section>
+
+    </div>
+
+    <datalist id="sugerencias"></datalist>
+
+    <!-- RESULTADO -->
+    <section class="panel-resultado">
+        <button type="button" class="btn-comparar" id="btn-comparar">Comparar mi lista con los regalos</button>
+
+        <div class="resultado-shower" id="resultado-shower">
+            <p class="ayuda">Agrega productos en las dos listas y presiona <b>Comparar</b>.</p>
+        </div>
+    </section>
+
+</main>
+<!-- /Main -->
+
+<footer>
+
+    <div class="footer-columnas">
+
+        <div class="footer-col">
+            <h4>BabyShop</h4>
+            <p>Todo para tu bebé: coches, sillas de auto, lactancia, dormitorio, higiene y juguetes.</p>
+            <p>📍 Jacobo Hunter - Arequipa</p>
+
+            <div class="redes">
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/FACEBOOK.png" alt="Facebook">
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/INSTAGRAM.png" alt="Instagram">
+                </a>
+
+                <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <img src="../IMG/ICONOS/LOGOTWITTER.png" alt="Twitter">
+                </a>
+
+            </div>
+
+            <p>💳 Pagos: Yape, Plin, tarjetas y efectivo</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Tienda</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="babyshower.html">Lista de Baby Shower</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="frames.html">Multimedia</a></li>
+                <li><a href="perfil.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+                <li><a href="herramientas.html">Herramientas para papás</a></li>
+                <li><a href="envios.html">Envíos, cambios y devoluciones</a></li>
+                <li><a href="terminos.html">Términos y privacidad</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <a href="reclamaciones.html" class="libro-link">
+                <img src="../IMG/ICONOS/LIBRODERECLAMACIONES.png"
+                     alt="Libro de reclamaciones">
+            </a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Atención al cliente</h4>
+            <p>📞 (054) 123 456 &nbsp;·&nbsp; 📱 987 654 321</p>
+            <p>✉️ babyshop@correo.com</p>
+            <p>🕒 Lun a Vie 9:00 - 20:00<br>Sáb 9:00 - 18:00 / Dom 10:00 - 14:00</p>
+
+            <iframe
+                title="Ubicación BabyShop"
+                class="mapa-footer"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5686%2C-16.4511%2C-71.5486%2C-16.4311&amp;layer=mapnik&amp;marker=-16.4411%2C-71.5586">
+            </iframe>
+        </div>
+
+    </div>
+
+    <p class="footer-copy">
+        &copy; 2026 BabyShop - Todo para tu bebé | Jacobo Hunter - Arequipa
+    </p>
+
+</footer>
+
+<script src="../JS/babyshower.js"></script>
+
+</body>
+</html>
